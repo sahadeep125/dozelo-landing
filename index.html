@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dozelo — Baby Tracker for Feeds, Sleep &amp; Diapers | One Tap, No Account</title>
+  <meta name="description" content="Dozelo is the fastest, most private baby tracker. Log feeds, sleep and diapers in one tap from the app, a widget, the lock screen or Siri. Partner sync, twins, WHO growth charts and night mode. No account, and your data stays on your phone.">
+  <meta name="keywords" content="baby tracker, newborn tracker app, baby feeding tracker, breastfeeding timer, baby sleep tracker, diaper tracker, baby log app, nap tracker, twin baby tracker, pumping log, baby growth chart, private baby tracker, no account baby app">
+  <meta name="author" content="Dozelo">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#FEF8EC">
+  <!-- TODO: once the App Store listing is live, add: <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID"> -->
+
+  <link rel="canonical" href="https://dozelo.dsahathemes.in/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dozelo.dsahathemes.in/">
+  <meta property="og:site_name" content="Dozelo">
+  <meta property="og:title" content="Dozelo — Log it in one tap. Get back to your baby.">
+  <meta property="og:description" content="Feeds, sleep and diapers in one tap, from a widget, the lock screen or Siri. Partner sync and night mode. No account, and your data stays on your phone.">
+  <meta property="og:image" content="https://dozelo.dsahathemes.in/assets/icon.png">
+  <meta property="og:image:alt" content="Dozelo app icon: a sleeping baby tucked into a green crescent moon">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Dozelo — the fastest, most private baby tracker">
+  <meta name="twitter:description" content="One-tap feeds, sleep and diapers. Widgets, Siri, partner sync, night mode. No account.">
+  <meta name="twitter:image" content="https://dozelo.dsahathemes.in/assets/icon.png">
+
+  <meta name="apple-mobile-web-app-title" content="Dozelo">
+  <meta name="application-name" content="Dozelo">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "Dozelo",
+        "operatingSystem": "iOS 16.4+, Android 8.0+",
+        "applicationCategory": "HealthApplication",
+        "description": "The fastest, most private baby tracker. Log feeds, sleep and diapers in one tap from the app, a widget, the lock screen or Siri. No account; data stays on the phone.",
+        "image": "https://dozelo.dsahathemes.in/assets/icon.png",
+        "url": "https://dozelo.dsahathemes.in/",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free forever for logging, history, backup, export and partner sync. Optional Dozelo Pro subscription." }
+      },
+      {
+        "@type": "Organization",
+        "name": "Dozelo",
+        "url": "https://dozelo.dsahathemes.in/",
+        "logo": "https://dozelo.dsahathemes.in/assets/icon-512.png"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do I need an account to use Dozelo?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no Dozelo account and no Dozelo server. Everything you log is stored on your phone. Backup and partner sync use your own iCloud or Google Drive." } },
+          { "@type": "Question", "name": "Does the timer keep running if I close the app?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Timers store when they started, not a running count, so they keep going if you close the app, lock your phone or restart it." } },
+          { "@type": "Question", "name": "Can my partner and I both log?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Turn on Partner sync on both phones and entries sync through your own iCloud or Google Drive within seconds. For now both phones need to use the same Apple ID or Google account." } },
+          { "@type": "Question", "name": "Does Dozelo work for twins?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Add both babies and tap the Both pill on Home. While it's on, quick logs like diapers and bottles go to both babies at once." } },
+          { "@type": "Question", "name": "What is free and what is Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Logging, history, backup, export and partner sync are free forever. Dozelo Pro adds wake windows and nap suggestions, bedtime reminders, trend insights, a pediatrician report PDF, more than two caregivers and premium recap cards." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-diaper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v3a9 9 0 0 1-18 0V7z"/><path d="M8 7v3M16 7v3"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24" fill="currentColor"><circle cx="8" cy="10" r="1.8"/><circle cx="15" cy="9" r="1.4"/><circle cx="12" cy="15" r="2"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="i-growth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-widget" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-9 6 6 0 0 0-11.6 1.6A3.8 3.8 0 0 0 7 19h10.5z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 2.3 13.4 12l-9.8 9.7c-.3-.2-.5-.6-.5-1.1V3.4c0-.5.2-.9.5-1.1z"/><path fill="#FBBC04" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4z"/><path fill="#4285F4" d="M3.6 2.3c.4-.3 1-.3 1.6 0l11.6 6.3-3.4 3.4z"/><path fill="#EA4335" d="M13.4 12l3.4 3.4-11.6 6.3c-.6.3-1.2.3-1.6 0z"/></symbol>
+  </defs>
+</svg>
+
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="./" aria-label="Dozelo home">
+      <img src="assets/logo.png" alt="" width="38" height="38">
+      <span>Dozelo</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#night">Night feeds</a></li>
+      <li><a href="#privacy">Privacy</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a class="btn btn-primary" href="#download">Get Dozelo</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Baby tracker for tired parents</span>
+        <h1>Log it in one tap. <em>Get back to the baby.</em></h1>
+        <p class="lead">Dozelo tracks feeds, sleep and diapers faster than you can find a pen. Log from the app, a widget, the lock screen or Siri. Your baby's log stays on your phone, and you never need an account.</p>
+        <div class="store-row" id="hero-download">
+          <!-- TODO: replace href with the App Store URL once the listing is live -->
+          <a class="store-btn" href="#download" aria-label="Download Dozelo on the App Store">
+            <svg><use href="#i-apple"/></svg>
+            <span><small>Download on the</small><strong>App Store</strong></span>
+          </a>
+          <a class="store-btn light" href="https://play.google.com/store/apps/details?id=com.deep125.dozelo" aria-label="Get Dozelo on Google Play">
+            <svg><use href="#i-play"/></svg>
+            <span><small>Get it on</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+        <div class="hero-proof">
+          <span><svg><use href="#i-check"/></svg>Free forever for logging</span>
+          <span><svg><use href="#i-check"/></svg>No account, no sign-up</span>
+          <span><svg><use href="#i-check"/></svg>Works offline</span>
+        </div>
+      </div>
+
+      <div class="phone-stage" aria-hidden="true">
+        <div class="toast">Wet diaper logged · <u>Undo</u></div>
+        <div class="badge-float"><span class="ic"><svg><use href="#i-sync"/></svg></span>Synced to partner</div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-island"></div>
+            <div class="ps-status"><span>3:14</span><span>●●● 82%</span></div>
+            <div class="ps-body">
+              <div class="ps-head">
+                <div class="ps-avatar">M</div>
+                <div><div class="ps-name">Mila</div><div class="ps-age">7 weeks, 2 days</div></div>
+              </div>
+              <div class="ps-since">
+                <div><i><span class="dot" style="background:var(--feed)"></span>Last feed</i><b>1h 50m</b><i>Left next</i></div>
+                <div><i><span class="dot" style="background:var(--diaper)"></span>Diaper</i><b>12m</b><i>Wet</i></div>
+                <div><i><span class="dot" style="background:var(--sleep)"></span>Awake</i><b>—</b><i>Asleep</i></div>
+              </div>
+              <div class="ps-timer">
+                <div><span>Sleeping</span><br><b data-timer>0:42:17</b></div>
+                <span class="stop">Wake up</span>
+              </div>
+              <div class="ps-label">Quick log</div>
+              <div class="ps-grid">
+                <div class="ps-tile t-feed"><span class="ic"><svg><use href="#i-drop"/></svg></span>Feed</div>
+                <div class="ps-tile t-sleep"><span class="ic"><svg><use href="#i-moon"/></svg></span>Sleep</div>
+                <div class="ps-tile t-wet"><span class="ic"><svg><use href="#i-diaper"/></svg></span>Wet</div>
+                <div class="ps-tile t-dirty"><span class="ic"><svg><use href="#i-dots"/></svg></span>Dirty</div>
+                <div class="ps-tile t-pump"><span class="ic"><svg><use href="#i-flask"/></svg></span>Pump</div>
+                <div class="ps-tile t-growth"><span class="ic"><svg><use href="#i-growth"/></svg></span>Growth</div>
+              </div>
+              <div class="ps-today">
+                <div><b>8</b><i>feeds</i></div>
+                <div><b>13h</b><i>sleep</i></div>
+                <div><b>6·3</b><i>wet·dirty</i></div>
+              </div>
+            </div>
+            <div class="ps-tabbar">
+              <span class="on"><svg><use href="#i-home"/></svg>Home</span>
+              <span><svg><use href="#i-list"/></svg>History</span>
+              <span><svg><use href="#i-chart"/></svg>Insights</span>
+              <span><svg><use href="#i-heart"/></svg>Health</span>
+              <span><svg><use href="#i-gear"/></svg>Settings</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHERE YOU LOG ────────────────────────────────────── -->
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <b>Log from anywhere:</b>
+      <span><svg><use href="#i-phone"/></svg>The app</span>
+      <span><svg><use href="#i-widget"/></svg>Home screen widgets</span>
+      <span><svg><use href="#i-lock"/></svg>Lock screen Live Activity</span>
+      <span><svg><use href="#i-mic"/></svg>"Log a diaper in Dozelo"</span>
+      <span><svg><use href="#i-bolt"/></svg>Long-press the app icon</span>
+    </div>
+  </div>
+
+  <!-- ── TRACKERS ─────────────────────────────────────────── -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Everything in one place</span>
+        <h2>The things you track <em>every two hours</em>, done in a second.</h2>
+        <p>The things you log most are a single tap on Home. Did you tap the wrong one? An Undo appears for a few seconds, and you can fix or backdate any entry later in History.</p>
+      </div>
+
+      <div class="trackers">
+        <article class="tracker reveal">
+          <div class="ic" style="background:var(--feed)"><svg><use href="#i-drop"/></svg></div>
+          <h3>Feeds</h3>
+          <p>A breastfeeding timer that remembers which side you finished on and highlights where to start next. Bottles and solids are a tap away.</p>
+          <ul><li>Left / right timer</li><li>Bottle amounts</li><li>Formula or breast milk</li></ul>
+        </article>
+        <article class="tracker reveal">
+          <div class="ic" style="background:var(--sleep)"><svg><use href="#i-moon"/></svg></div>
+          <h3>Sleep</h3>
+          <p>Tap once when baby falls asleep and again when they wake. Naps and nights add up on their own, and the timer survives app restarts.</p>
+          <ul><li>Naps &amp; nights</li><li>Daily totals</li><li>Wake windows (Pro)</li></ul>
+        </article>
+        <article class="tracker reveal">
+          <div class="ic" style="background:var(--diaper)"><svg><use href="#i-diaper"/></svg></div>
+          <h3>Diapers</h3>
+          <p>Wet, dirty or both, logged instantly. See today's count at a glance, which is often the first thing the pediatrician asks about.</p>
+          <ul><li>Wet · Dirty · Both</li><li>Color notes</li><li>Daily counts</li></ul>
+        </article>
+        <article class="tracker reveal">
+          <div class="ic" style="background:var(--pump)"><svg><use href="#i-flask"/></svg></div>
+          <h3>Pumping</h3>
+          <p>Log sessions and amounts per side so you know how your supply and stash are doing.</p>
+          <ul><li>Per-side amounts</li><li>Session timer</li></ul>
+        </article>
+        <article class="tracker reveal">
+          <div class="ic" style="background:var(--sage)"><svg><use href="#i-growth"/></svg></div>
+          <h3>Growth</h3>
+          <p>Weight, length and head size plotted on WHO growth charts, with corrected age for babies born early.</p>
+          <ul><li>WHO percentiles</li><li>Corrected age</li><li>Metric or imperial</li></ul>
+        </article>
+        <article class="tracker reveal">
+          <div class="ic" style="background:var(--ink)"><svg><use href="#i-plus"/></svg></div>
+          <h3>Your own trackers</h3>
+          <p>Tummy time, vitamin D, bath night: add any tracker with the fields you need, then reorder or hide trackers on Home.</p>
+          <ul><li>Custom fields</li><li>Reorder Home</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NIGHT ────────────────────────────────────────────── -->
+  <section class="section night" id="night">
+    <div class="stars"></div>
+    <div class="wrap" style="position:relative">
+      <div class="section-head reveal">
+        <span class="eyebrow">Built for 3am</span>
+        <h2>You shouldn't have to <em>wake up</em> to log a feed.</h2>
+        <p>Night mode dims everything to near-black with soft warm-red text, so your eyes, and your baby's, can stay sleepy. Most logs never need you to open the app.</p>
+      </div>
+
+      <div class="night-grid">
+        <div class="night-card reveal">
+          <div class="ic"><svg><use href="#i-eye"/></svg></div>
+          <h3>Night mode</h3>
+          <p>Near-black screens with dim warm text. Turn it on yourself or let it switch on automatically at night.</p>
+        </div>
+        <div class="night-card reveal">
+          <div class="ic"><svg><use href="#i-lock"/></svg></div>
+          <h3>Lock screen timers</h3>
+          <p>Feed and sleep timers sit on the lock screen and Dynamic Island, so you can check them at a glance. Tap to jump straight in.</p>
+        </div>
+        <div class="night-card reveal">
+          <div class="ic"><svg><use href="#i-mic"/></svg></div>
+          <h3>Hands-free Siri</h3>
+          <p>Hands full? Ask Siri to log a diaper or start a feed on the left or right side.</p>
+        </div>
+        <div class="night-card reveal">
+          <div class="ic"><svg><use href="#i-hand"/></svg></div>
+          <h3>One-handed</h3>
+          <p>Big targets low on the screen, quick actions on the app icon, and buttons right in the widgets.</p>
+        </div>
+      </div>
+
+      <div class="lockscreen reveal" aria-hidden="true">
+        <div class="la">
+          <span class="ic" style="background:#3A2218;color:#FFA68C"><svg><use href="#i-drop"/></svg></span>
+          <span class="meta"><small>Feeding · Left</small><b>12:48</b></span>
+          <span class="act">Since 2:01</span>
+        </div>
+        <div class="la">
+          <span class="ic" style="background:#1A2636;color:#93AED0"><svg><use href="#i-moon"/></svg></span>
+          <span class="meta"><small>Mila is sleeping</small><b>1:06:22</b></span>
+          <span class="act">Since 2:08</span>
+        </div>
+        <p class="la-caption">Live Activities on the lock screen and Dynamic Island</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SPLITS: sharing, growth, privacy ─────────────────── -->
+  <section class="section" id="family">
+    <div class="wrap">
+
+      <div class="split reveal">
+        <div>
+          <span class="eyebrow">Two parents, one log</span>
+          <h3>Whoever's on shift, <em>everyone's in the loop.</em></h3>
+          <p class="lede">Partner sync shares entries between phones within seconds of logging. It runs through your own iCloud or Google Drive, so nobody has to ask "when did she last eat?"</p>
+          <ul class="checks">
+            <li><span><b>Partner sync</b>, free for two caregivers</span></li>
+            <li><span><b>Twins mode:</b> tap <b>Both</b> and one diaper or bottle log goes to both babies</span></li>
+            <li><span><b>Multiple babies</b>, with a quick switcher at the top of Home</span></li>
+            <li><span><b>More caregivers and a nanny view</b> with Pro</span></li>
+          </ul>
+        </div>
+        <div class="visual sync-visual" aria-hidden="true">
+          <div class="mini-phone">
+            <header>Your phone</header>
+            <div class="mini-row new"><i style="background:var(--feed)"></i>Bottle · 90 ml<em>3:02</em></div>
+            <div class="mini-row"><i style="background:var(--diaper)"></i>Wet diaper<em>2:55</em></div>
+            <div class="mini-row"><i style="background:var(--sleep)"></i>Nap · 1h 10m<em>12:40</em></div>
+          </div>
+          <div class="sync-arrow"><svg><use href="#i-sync"/></svg>seconds</div>
+          <div class="mini-phone">
+            <header>Partner's phone</header>
+            <div class="mini-row new"><i style="background:var(--feed)"></i>Bottle · 90 ml<em>3:02</em></div>
+            <div class="mini-row"><i style="background:var(--diaper)"></i>Wet diaper<em>2:55</em></div>
+            <div class="mini-row"><i style="background:var(--sleep)"></i>Nap · 1h 10m<em>12:40</em></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="split flip reveal">
+        <div>
+          <span class="eyebrow">Growth &amp; insights</span>
+          <h3>See the week, <em>not just the last feed.</em></h3>
+          <p class="lede">Weekly totals show bottle volume, breastfeeding time, naps and diapers side by side. Growth is plotted against WHO standards, using corrected age for babies born early.</p>
+          <ul class="checks">
+            <li><span><b>WHO growth charts</b> for weight, length and head size</span></li>
+            <li><span><b>Corrected age</b> up to 2 years for premature babies</span></li>
+            <li><span><b>Export to CSV or PDF</b> for 7 or 14 days, free</span></li>
+            <li><span><b>Pediatrician report</b> and trend comparisons with Pro</span></li>
+          </ul>
+        </div>
+        <div class="visual growth-visual" aria-hidden="true">
+          <svg viewBox="0 0 400 240" fill="none">
+            <defs>
+              <linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDE4CF"/><stop offset="1" stop-color="#EEF2E6"/></linearGradient>
+            </defs>
+            <g stroke="#EADFC9" stroke-width="1">
+              <path d="M30 40H390M30 90H390M30 140H390M30 190H390"/>
+            </g>
+            <path d="M30 170 C 110 110, 200 70, 390 30 L390 90 C 200 125, 110 160, 30 205 Z" fill="url(#band)"/>
+            <path d="M30 188 C 110 135, 200 98, 390 60" stroke="#B5C29E" stroke-width="2" stroke-dasharray="5 5"/>
+            <path d="M30 192 L 85 158 L 140 132 L 200 108 L 260 92 L 320 76" stroke="#718454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="#FFFBF3" stroke="#718454" stroke-width="2.5">
+              <circle cx="30" cy="192" r="5"/><circle cx="85" cy="158" r="5"/><circle cx="140" cy="132" r="5"/><circle cx="200" cy="108" r="5"/><circle cx="260" cy="92" r="5"/>
+            </g>
+            <circle cx="320" cy="76" r="7" fill="#FF9275" stroke="#FFFBF3" stroke-width="3"/>
+            <g font-family="Inter, sans-serif" font-size="11" fill="#8A927E">
+              <text x="30" y="226">Birth</text><text x="140" y="226">1 mo</text><text x="260" y="226">2 mo</text><text x="360" y="226">3 mo</text>
+            </g>
+            <g transform="translate(262 34)">
+              <rect width="112" height="30" rx="10" fill="#35452D"/>
+              <text x="56" y="19" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#FEF8EC">5.4 kg · 58th</text>
+            </g>
+          </svg>
+          <div class="growth-legend"><span><b>Weight for age</b> · WHO</span><span>shaded = 15th–85th percentile</span></div>
+        </div>
+      </div>
+
+      <div class="split reveal" id="privacy">
+        <div>
+          <span class="eyebrow">Private by design</span>
+          <h3>Your baby's data <em>never leaves your phone.</em></h3>
+          <p class="lede">Dozelo has no account and no server. Feeds, sleep, diapers, growth, notes and your baby's name are stored only on your device. Backups go to your own iCloud or Google Drive, and we can't read them.</p>
+          <ul class="checks">
+            <li><span><b>No sign-up</b>: open the app and start logging</span></li>
+            <li><span><b>Anonymous stats only</b>: we count "a diaper was logged", never names, notes, amounts or times</span></li>
+            <li><span><b>Delete everything</b> in one tap from Settings</span></li>
+          </ul>
+          <p style="margin-top:22px"><a href="privacy.html">Read the privacy policy →</a></p>
+        </div>
+        <div class="visual privacy-visual">
+          <div class="pv-row"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><b>Stored on your phone</b><span>Every entry lives in an on-device database.</span></div></div>
+          <div class="pv-row"><span class="ic"><svg><use href="#i-cloud"/></svg></span><div><b>Backed up to your cloud</b><span>An iCloud or Google Drive app folder that only you can open.</span></div></div>
+          <div class="pv-row"><span class="ic"><svg><use href="#i-undo"/></svg></span><div><b>Move phones anytime</b><span>Restore a backup on a new phone from the welcome screen.</span></div></div>
+          <div class="pv-row no"><span class="ic"><svg><use href="#i-x"/></svg></span><div><b>No Dozelo account or server</b><span>There's nothing for us to leak, sell or lose.</span></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PRICING ──────────────────────────────────────────── -->
+  <section class="section pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Fair pricing</span>
+        <h2>Free for the basics. <em>Forever.</em></h2>
+        <p>The things you need every day never sit behind a paywall. Pro adds the extras that help you plan ahead.</p>
+      </div>
+      <div class="plans">
+        <div class="plan reveal">
+          <span class="tag">Free</span>
+          <h3>Dozelo</h3>
+          <p class="price">$0 · no time limit</p>
+          <ul class="checks">
+            <li>Unlimited feed, sleep, diaper, pump &amp; growth logs</li>
+            <li>Full history with edit, backdate &amp; undo</li>
+            <li>Widgets, Live Activities &amp; Siri</li>
+            <li>Partner sync for 2 caregivers</li>
+            <li>Twins &amp; multiple babies</li>
+            <li>iCloud / Google Drive backup</li>
+            <li>CSV &amp; PDF export</li>
+            <li>Night mode</li>
+          </ul>
+          <p class="foot">No account, no ads in your baby's log.</p>
+        </div>
+        <div class="plan pro reveal">
+          <span class="tag">Dozelo Pro</span>
+          <h3>Plan ahead</h3>
+          <p class="price">Monthly or yearly · free trial</p>
+          <ul class="checks">
+            <li>Wake windows &amp; nap suggestions</li>
+            <li>Bedtime and nap reminders</li>
+            <li>Trend insights &amp; period comparisons</li>
+            <li>Pediatrician report PDF</li>
+            <li>More than 2 caregivers &amp; nanny view</li>
+            <li>Premium recap card styles</li>
+          </ul>
+          <p class="foot">We remind you before a trial renews. Cancel anytime in your App Store or Google Play settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ──────────────────────────────────────────────── -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Questions</span>
+        <h2>Good to know</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. There's no Dozelo account and no Dozelo server. Open the app, add your baby and start logging. Backup and partner sync are optional and use your own iCloud or Google Drive.</p>
+        </details>
+        <details>
+          <summary>Does the timer keep running if I close the app?</summary>
+          <p>Yes. Timers store when they started, not a running count, so they keep going if you close the app, lock your phone or restart it.</p>
+        </details>
+        <details>
+          <summary>How do I share with my partner?</summary>
+          <p>Turn on Settings → Partner sync on both phones. Entries sync through your own iCloud or Google Drive within seconds of logging. For now both phones need to use the same Apple ID or Google account.</p>
+        </details>
+        <details>
+          <summary>Does it work for twins?</summary>
+          <p>Yes. Add both babies, then tap the <strong>Both</strong> pill on Home. While it's on, quick logs like diapers and bottles go to both babies at once. Tap a baby's name to switch between them.</p>
+        </details>
+        <details>
+          <summary>What is corrected age?</summary>
+          <p>For babies born early, corrected age counts from the original due date. Add the due date in your baby's profile and Dozelo shows both ages, and plots growth against corrected age up to 2 years.</p>
+        </details>
+        <details>
+          <summary>How do I move to a new phone?</summary>
+          <p>Turn on automatic backup in Settings → Backup &amp; export. On the new phone, choose "Restore backup" on the welcome screen. You can also save a backup file or export everything as CSV or PDF at any time, for free.</p>
+        </details>
+        <details>
+          <summary>Is Dozelo medical advice?</summary>
+          <p>No. Dozelo is a log for parents, not a medical device. Totals and growth percentiles come from what you log and from published WHO standards. If you're worried about your baby, contact your pediatrician or your local emergency number.</p>
+        </details>
+      </div>
+      <p style="text-align:center;margin-top:28px;color:var(--ink-2)">More answers on the <a href="support.html">support page</a>.</p>
+    </div>
+  </section>
+
+  <!-- ── CTA ──────────────────────────────────────────────── -->
+  <section class="cta" id="download">
+    <div class="wrap">
+      <div class="cta-card reveal">
+        <img src="assets/logo.png" alt="Dozelo app icon" width="112" height="112">
+        <div>
+          <h2>Fewer notes on your hand. More sleep.</h2>
+          <p>Free on iPhone and Android. Set up in under a minute, with no account needed.</p>
+        </div>
+        <div class="store-row">
+          <!-- TODO: replace href with the App Store URL once the listing is live -->
+          <a class="store-btn" href="#download" aria-label="Download Dozelo on the App Store">
+            <svg><use href="#i-apple"/></svg>
+            <span><small>Download on the</small><strong>App Store</strong></span>
+          </a>
+          <a class="store-btn light" href="https://play.google.com/store/apps/details?id=com.deep125.dozelo" aria-label="Get Dozelo on Google Play">
+            <svg><use href="#i-play"/></svg>
+            <span><small>Get it on</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="./"><img src="assets/logo.png" alt="" width="38" height="38"><span>Dozelo</span></a>
+        <p>The fastest, most private baby tracker. Made by a small independent team for parents running on very little sleep.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#night">Night mode</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help &amp; legal</h4>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="mailto:sahadeep125@gmail.com">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <p>Dozelo is a log for parents, not medical advice or a medical device. If you're worried about your baby, contact your doctor or your local emergency number.</p>
+      <p>© <span data-year>2026</span> Dozelo</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>

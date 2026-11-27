@@ -1,0 +1,6 @@
+# Dozelo — dozelo.dsahathemes.in
+User-agent: *
+Allow: /
+Disallow: /_old-curava/
+
+Sitemap: https://dozelo.dsahathemes.in/sitemap.xml

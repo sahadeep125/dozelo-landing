@@ -1,0 +1,20 @@
+# Dozelo — Baby Tracker
+
+> Dozelo is the fastest, most private baby tracker for iPhone and Android. Parents log feeds, sleep and diapers in one tap from the app, a home screen widget, the lock screen (Live Activities) or Siri. There is no account and no server: all data stays on the phone, with optional backup and partner sync through the user's own iCloud or Google Drive.
+
+## Key facts
+
+- Trackers: breastfeeding timer (remembers the next side), bottles, solids, sleep (naps and nights), diapers (wet, dirty, both, color), pumping (per side), growth (weight, length, head size on WHO charts), and custom trackers.
+- Fast logging: one-tap quick logs with undo, home screen widgets, Live Activities, Siri ("Log a diaper in Dozelo"), and app icon quick actions. Timers survive app restarts.
+- Night mode: near-black screens with dim warm-red text for night feeds.
+- Family: partner sync, twins mode (log to both babies at once), multiple babies, and corrected age for premature babies.
+- Privacy: no account, no server, anonymous usage stats only, and one-tap delete all data.
+- Free forever: logging, history, backup, CSV/PDF export, and partner sync for 2 caregivers. Dozelo Pro (subscription with free trial) adds wake windows and nap suggestions, bedtime reminders, trend insights, a pediatrician report PDF, more caregivers and premium recap cards.
+- Dozelo is a log for parents, not a medical device or medical advice.
+
+## Pages
+
+- [Home](https://dozelo.dsahathemes.in/)
+- [Support & FAQ](https://dozelo.dsahathemes.in/support.html)
+- [Privacy Policy](https://dozelo.dsahathemes.in/privacy.html)
+- [Terms & Conditions](https://dozelo.dsahathemes.in/terms.html)
